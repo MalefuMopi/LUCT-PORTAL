@@ -1,0 +1,32 @@
+:root {
+    --primary: #0dfdfd;
+    --bg: #f8f9fa;
+    --card: #ffffff;
+}
+
+body {
+    background: var(--bg);
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+}
+
+.header {
+    background: var(--primary);
+    color: white;
+    padding: 12px 0;
+}
+
+.sidebar {
+    width: 220px;
+    background: #fff;
+    border-right: 1px solid #e9ecef;
+    min-height: calc(100vh - 56px);
+}
+
+.content {
+    padding: 20px;
+}
+
+.card {
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
